@@ -28,7 +28,7 @@ BashirPortolio/
 The folder name assets is spelled that way in the project, and the pages link to it by that name, so keep the spelling unless you update every link.
 
 Run It Locally
-
+start index.html
 This is a static site, so there is nothing to install or build.
 
 Download or clone the repository:
