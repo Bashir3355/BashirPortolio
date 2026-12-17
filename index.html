@@ -1,75 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
-  <title>My Website</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bashir Abdulkadir | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio and online resume of Bashir Abdulkadir, an application development student in Seattle. One page with about, education, projects, work history, skills, volunteer work, and contact links. Warm light and dark themes with a mountain lake header. Similar to a developer CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe9d2;--card:#fffaf3;--text:#1e2630;--muted:#5b6573;--line:#e6cdb2;--bar:#c9b49c;--red:#c8102e;--link:#a30d26;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121821;--card:#1a2230;--text:#eef1f5;--muted:#a7b1bf;--line:#2c3748;--bar:#232d3c;--red:#ff4d67;--link:#ff8a9b}}
+:root[data-theme="dark"]{--bg:#121821;--card:#1a2230;--text:#eef1f5;--muted:#a7b1bf;--line:#2c3748;--bar:#232d3c;--red:#ff4d67;--link:#ff8a9b}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Montserrat,"Segoe UI",Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bar);z-index:10}
+a{color:var(--link)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 5vw}
+.logo{font-weight:700;font-size:1.5rem;color:#fff;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--red);font-weight:700}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;padding:6px 11px;border-radius:6px;font-size:.92rem;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:rgba(0,0,0,.18);outline:none}
+.hero{position:relative;min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#0d141d}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,18,.72),rgba(8,12,18,.1) 70%)}
+.hero .in{position:relative;z-index:1;padding:60px 8vw;max-width:900px}
+.hero h1{margin:0 0 14px;font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.05;font-weight:600}
+.hero h1 span{color:#ff4d67}
+.hero p{margin:0 0 28px;font-size:1.1rem;max-width:34em;color:#e4e9f0}
+.btn{display:inline-block;padding:12px 26px;border:1.5px solid var(--red);color:var(--red);text-decoration:none;font-weight:600;border-radius:3px;margin:0 10px 10px 0;background:transparent}
+.hero .btn{color:#fff;border-color:#ff4d67}
+.btn:hover,.btn:focus-visible{background:var(--red);color:#fff;outline:none}
+.btn.solid{background:var(--red);color:#fff}
+section{padding:64px 5vw;max-width:1100px;margin:0 auto}
+h2{margin:0 0 26px;font-size:clamp(1.7rem,4vw,2.3rem);font-weight:600}
+h3{margin:0;font-size:1.05rem;font-weight:600}
+.meta{margin:2px 0 8px;color:var(--muted);font-size:.86rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin:5px 0;font-size:.94rem}
+.about{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:36px;align-items:start}
+.about img{width:100%;aspect-ratio:1;object-fit:cover;border:10px solid var(--card);border-radius:4px;display:block}
+.facts{list-style:none;padding:0;margin:18px 0 22px}
+.facts li{margin:3px 0}
+.facts b{display:inline-block;min-width:96px}
+.job{border-left:4px solid var(--red);margin-bottom:16px}
+.job.card{border-left-width:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{border:1px solid var(--line);background:var(--bg);border-radius:20px;padding:4px 13px;font-size:.86rem}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:480px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:.94rem}
+th{font-weight:600}
+.contact a.card{display:block;text-decoration:none;color:var(--text)}
+.contact a.card:hover,.contact a.card:focus-visible{border-color:var(--red);outline:none}
+.contact small{display:block;color:var(--muted)}
+footer{background:#2f3a4a;color:#dfe5ee;text-align:center;padding:34px 5vw;font-size:.9rem}
+footer .logo{display:block;margin-bottom:6px}
+@media (max-width:720px){.about{grid-template-columns:1fr}.about img{max-width:260px}header{flex-direction:column;align-items:flex-start;gap:4px}}
+</style>
 </head>
-
 <body>
-  <!-- Header -->
-  <section id="header">
-    <div class="header container">
-      <div class="nav-bar">
-        <div class="brand">
-          <a href="./index.html">
-            <h1><span>B</span>ashir</h1>
-          </a>
-          <!-- span is just inline container for pharasing the content-->
-        </div>
-        <div class="nav-list">
-          <div class="hamburger">
-            <div class="bar"></div>
-          </div>
-          <ul>
-            <li><a href="./index.html" data-after="Home">Home</a></li>
-            <li><a href="./work.html" data-after="Projects">Work</a></li>
-            <li><a href="./about.html" data-after="About">About</a></li>
-            <li><a href="./contact.html" data-after="Contact">Contact</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- End Header -->
+<header>
+<a class="logo" href="#home"><b>B</b>ASHIR</a>
+<nav aria-label="Sections">
+<a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#volunteer">Volunteer</a><a href="#contact">Contact</a>
+</nav>
+</header>
 
+<div class="hero" id="home">
+<svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c131c"/><stop offset="1" stop-color="#4a586e"/></linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18212d"/><stop offset="1" stop-color="#090e14"/></linearGradient></defs>
+<rect width="1200" height="600" fill="url(#sky)"/>
+<path d="M0 340L170 220L260 292L430 140L560 272L700 188L860 300L1010 208L1200 336V400H0Z" fill="#2a3544"/>
+<path d="M0 392L120 304L300 366L480 272L650 366L820 292L1000 366L1200 304V420H0Z" fill="#161e29"/>
+<rect y="400" width="1200" height="200" fill="url(#lake)"/>
+<path d="M0 400L120 496L300 434L480 528L650 434L820 508L1000 434L1200 496V400Z" fill="#101822" opacity=".7"/>
+</svg>
+<div class="in">
+<h1>Hello,<br>My name is<br><span>Bashir</span></h1>
+<p>Application development student in Seattle with a background in customer service, software testing, and technical documentation.</p>
+<a class="btn" href="#contact">Contact me</a><a class="btn" href="assets/Bashir_Abdulkadir_CV.pdf">Download resume</a>
+</div>
+</div>
 
-  <!-- Hero Section  -->
-  <section id="hero">
-    <div class="hero container">
-      <div>
-        <h1>Hello, <span></span></h1>
-        <h1>My Name is <span></span></h1>
-        <h1>Bashir <span></span></h1>
-        <a href="./contact.html" class="cta">Contact Me</a>
-      </div>
-    </div>
-  </section>
-  <!-- End Hero Section  -->
-  <!-- Footer -->
-  <section id="footer">
-    <div class="footer container">
-      <div class="brand">
-        <h1><span>B</span>ashir</h1>
-      </div>
-      <h2>All right reserved </h2>
-      <div class="social-icon">
-        <div class="social-item">
-          <a href="#"><img src="./imgs/facebook-new.png" /></a>
-        </div>
-        <div class="social-item">
-          <a href="#"><img src="./imgs/instagram-new.png" /></a>
-        </div>
-        <div class="social-item">
-          <a href="#"><img src="./imgs/behance.png" /></a>
-        </div>
-      </div>
-      <p>Copyright © 2023 Bashir. All rights reserved</p>
-    </div>
-  </section>
-  <!-- End Footer -->
+<section id="about">
+<h2>About me</h2>
+<div class="about">
+<img src="imgs/profile.jpg" alt="Portrait of Bashir Abdulkadir">
+<div>
+<p>I am an Application Development student who pursued an AA degree in Computer Science. I have hands-on experience in web projects, software testing, and technical documentation. My customer service and transportation background gives me clear communication, accurate recordkeeping, and a practical approach to solving problems.</p>
+<p>I work comfortably in a team using GitHub issues, branches, and pull requests. I am looking for remote opportunities in customer support, technical support, quality assurance, or application development.</p>
+<ul class="facts">
+<li><b>Location</b> Seattle, WA</li>
+<li><b>Email</b> <a href="mailto:muscab211@gmail.com">muscab211@gmail.com</a></li>
+<li><b>Phone</b> <a href="tel:2068613282">206-861-3282</a></li>
+<li><b>Availability</b> Full-time, part-time, and flexible remote work</li>
+</ul>
+<a class="btn solid" href="assets/Bashir_Abdulkadir_CV.pdf">Download resume</a>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="grid">
+<div class="card"><h3>Bachelor of Applied Science, Application Development</h3><p class="meta">North Seattle College | In progress, expected June 2028</p></div>
+<div class="card"><h3>Associate of Arts (AA), Computer Science</h3><p class="meta">Renton Technical College | 2022 - 2025</p></div>
+<div class="card"><h3>High School Diploma</h3><p class="meta">SIMAD, Africa | January 2000</p></div>
+<div class="card"><h3>College-level Studies Certificate</h3><p class="meta">Imamu Shaafi, Africa | Some college, no degree</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Application Testing Project: CoinQuest</h3><p class="meta">North Seattle College | Application Testing course</p>
+<ul><li>Prepared a test plan and 18 black-box test cases using two test design techniques.</li><li>Documented defects with reproduction steps, expected and actual results, severity, and priority.</li><li>Recorded source review and automated retest findings, and tracked blocked and unexecuted cases separately from completed tests.</li></ul></div>
+<div class="card"><h3>RAG and Static Website Projects: NSC Tech Hub</h3><p class="meta">Collaborative student projects</p>
+<ul><li>Wrote project documentation and a workflow diagram to help the team understand the RAG system and its implementation steps.</li><li>Organized team contributions through GitHub issues, branches, and pull requests.</li><li>Helped improve website navigation, content presentation, and responsive design.</li></ul></div>
+<div class="card"><h3>Architecture Explorer: Ghost</h3><p class="meta">Course project</p>
+<ul><li>Developed and documented an architecture exploration prototype related to the Ghost content platform.</li><li>Maintained project and deployment instructions on GitHub.</li></ul></div>
+<div class="card"><h3>Personal Portfolio Website</h3><p class="meta">Fall 2023 final project | HTML, CSS, GitHub Pages</p>
+<ul><li>Built a multi-page portfolio with Home, Work, About, and Contact pages, including a contact form and a Download Resume button.</li><li>Published the site with GitHub Pages and managed the code in a GitHub repository.</li><li><a href="https://github.com/Bashir3355/BashirPortolio">github.com/Bashir3355/BashirPortolio</a></li></ul></div>
+</div>
+</section>
+
+<section id="experience">
+<h2>Work experience</h2>
+<div class="card job"><h3>Shuttle Driver</h3><p class="meta">SkyHop Global | SeaTac, WA | June 2016 - 2021</p>
+<ul><li>Helped passengers board and handle luggage while following routes, schedules, and safety procedures.</li><li>Communicated with dispatch and handled customer needs professionally.</li><li>Followed safe driving habits and safety regulations, and kept the vehicle clean and presentable.</li></ul></div>
+<div class="card job"><h3>Transportation Driver</h3><p class="meta">Eastside For Hire Transportation | Tukwila, WA | Feb 2010 - Oct 2016</p>
+<ul><li>Provided safe door-to-door transportation, including help with luggage and mobility equipment.</li><li>Completed trip sheets and daily paperwork, and coordinated with office staff and dispatchers.</li></ul></div>
+<div class="card job"><h3>Ramp Agent</h3><p class="meta">DAL Global Services | SeaTac, WA | Mar 2010 - Dec 2012</p>
+<ul><li>Supported aircraft ground handling, baggage transfers, ramp setup, and equipment checks.</li><li>Followed ground-handling safety procedures while assisting with aircraft servicing.</li><li>Monitored passenger safety during boarding and deplaning.</li></ul></div>
+<div class="card job"><h3>Customer Service and Cashier</h3><p class="meta">N.W. Halal Foods | Seattle, WA | Aug 2007 - May 2010</p>
+<ul><li>Assisted customers, processed payments, and stocked merchandise.</li><li>Directed customers to merchandise, tagged items with prices, and checked expiration dates.</li><li>Reconciled daily transactions at the end of each day.</li></ul></div>
+<div class="card job"><h3>Security Guard and Parking Attendant</h3><p class="meta">Kulmiye Hotel | Jigjiga, Ethiopia | Jan 2003 - Apr 2005</p>
+<ul><li>Monitored public areas and surveillance cameras, and assisted visitors.</li><li>Reminded patrons of rules and responded to safety concerns, including contacting emergency services when needed.</li></ul></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Development</h3><div class="chips"><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>npm</span></div><p class="meta" style="margin-top:12px">Familiar with React, Node.js, Express, and SQL through coursework and study.</p></div>
+<div class="card"><h3>Testing</h3><div class="chips"><span>Test planning</span><span>Black-box test design</span><span>Defect reports</span><span>Jest</span><span>ESLint</span><span>Debugging</span></div></div>
+<div class="card"><h3>Collaboration</h3><div class="chips"><span>Code review</span><span>Issue tracking</span><span>Branches</span><span>Pull requests</span></div></div>
+<div class="card"><h3>Customer service</h3><div class="chips"><span>Customer assistance</span><span>Payment processing</span><span>Scheduling coordination</span><span>Accurate records</span></div></div>
+<div class="card"><h3>Cloud training</h3><p class="meta">AWS Academy Cloud Architecting, Cloud Developing, and Generative AI Foundations.</p><a href="https://www.credly.com/users/bashir-abdulkadir/badges/credly">View my Credly badges</a></div>
+</div>
+</section>
+
+<section id="volunteer">
+<h2>Volunteer experience and community</h2>
+<div class="card tw"><table>
+<thead><tr><th>Organization</th><th>Location</th><th>Year</th></tr></thead>
+<tbody>
+<tr><td>Northwest School of Karate</td><td>SeaTac, WA</td><td>2023</td></tr>
+<tr><td>Tukwila Community Center</td><td>Tukwila, WA</td><td>2021</td></tr>
+<tr><td>Mayr Youth Awareness</td><td>Burien, WA</td><td>2016</td></tr>
+<tr><td>African Development for Education and Health</td><td>Tukwila, WA</td><td>2010</td></tr>
+<tr><td>Seattle Public Schools and Local Community</td><td>Seattle, WA</td><td>2009</td></tr>
+</tbody></table></div>
+<p class="meta">Certificate of Recognition, Seattle Public Schools (March 2008)</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact me</h2>
+<div class="grid">
+<a class="card" href="mailto:muscab211@gmail.com"><h3>Email</h3><small>muscab211@gmail.com</small></a>
+<a class="card" href="tel:2068613282"><h3>Phone</h3><small>206-861-3282</small></a>
+<a class="card" href="https://www.linkedin.com/in/bashir-abdulkadir-72358b255"><h3>LinkedIn</h3><small>linkedin.com/in/bashir-abdulkadir-72358b255</small></a>
+<a class="card" href="https://github.com/Bashir3355"><h3>GitHub</h3><small>github.com/Bashir3355</small></a>
+</div>
+</section>
+
+<footer>
+<span class="logo"><b>B</b>ASHIR</span>
+Copyright © 2026 Bashir Abdulkadir. All rights reserved.
+</footer>
 </body>
-
 </html>
