@@ -1,4 +1,4 @@
-# Bashir Abdulkadir - Portfolio
+﻿# Bashir Abdulkadir - Portfolio
 
 My personal portfolio and online resume. It is a single static page built with HTML and CSS, with sections for About, Education, Projects, Work Experience, Skills, Volunteer Experience, and Contact.
 
@@ -10,7 +10,7 @@ My personal portfolio and online resume. It is a single static page built with H
 | This repository | https://github.com/Bashir3355/BashirPortolio |
 | My GitHub profile | https://github.com/Bashir3355 |
 | LinkedIn | https://www.linkedin.com/in/bashir-abdulkadir-72358b255 |
-| Resume (PDF) | [assets/Bashir_Abdulkadir_CV.pdf](assets/Bashir_Abdulkadir_CV.pdf) |
+| Resume (PDF) | [assets/Bashir_Abdulkadir_resume.pdf](assets/Bashir_Abdulkadir_resume.pdf) |
 
 ## Project structure
 
@@ -19,7 +19,7 @@ BashirPortolio/
 |-- index.html                        The whole website (HTML and CSS in one file)
 |-- README.md                         This file
 |-- assets/
-|   |-- Bashir_Abdulkadir_CV.pdf      Resume used by the Download resume buttons
+|   |-- Bashir_Abdulkadir_resume.pdf      Resume used by the Download resume buttons
 |-- imgs/
     |-- profile.jpg                   Profile photo shown in the About section
 ```
@@ -50,7 +50,7 @@ Then visit http://localhost:8000 and press Ctrl+C in the terminal to stop it.
 | To change | Do this |
 | --- | --- |
 | Text on the page | Edit `index.html` |
-| Resume | Replace `assets/Bashir_Abdulkadir_CV.pdf` and keep the same file name |
+| Resume | Replace `assets/Bashir_Abdulkadir_resume.pdf` and keep the same file name |
 | Profile photo | Replace `imgs/profile.jpg` and keep the same file name |
 
 After any change, commit and push to the `main` branch. The live site updates in a minute or two.
